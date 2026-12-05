@@ -1,34 +1,33 @@
-<h1 align="center">whoischat@github:~$</h1>
+<h1 align="center">Batuhan Sarısoy</h1>
 
 <p align="center">
+  <code>whoischat@github:~$</code><br />
   <a href="https://github.com/whoisch4t">English</a> · <b>Türkçe</b>
 </p>
 
 <p align="center">
-  <a href="https://batuhansarisoy.dev"><img src="icons/portfolio.svg" width="40" alt="Portfolio" title="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/whoischat/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
-  <a href="mailto:batuhansrsy0@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email" title="batuhansrsy0@gmail.com" /></a>
+  Full-stack geliştirici. <a href="https://bleemapp.com"><b>Bleem</b></a>'de Lead Developer ve UI/UX Designer, Türkiye'de yaşıyorum.<br />
+  Ürünleri baştan sona geliştiriyorum: mobil ve web arayüzleri, API'ler, gerçek zamanlı servisler, veritabanı ve deployment.<br />
+  <sub>Tam zamanlı pozisyonlara, freelance projelere ve uzaktan çalışmaya açığım.</sub>
 </p>
 
 <p align="center">
-  <a href="https://batuhansarisoy.dev"><img src="icons/portfolio.svg" width="40" alt="Portfolyo" title="Portfolyo" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
-  <a href="https://www.hackerrank.com/profile/YOUR_HACKERRANK"><img src="icons/hackerrank.svg" width="40" alt="HackerRank" title="HackerRank" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/whoischat/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
   <a href="mailto:batuhansrsy0@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="E-posta" title="batuhansrsy0@gmail.com" /></a>
 </p>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whoisch4t/whoischat/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whoisch4t/whoischat/output/pacman-contribution-graph.svg">
-    <img alt="GitHub katkı grafiğimi yiyen Pac-Man" src="https://raw.githubusercontent.com/whoisch4t/whoischat/output/pacman-contribution-graph.svg" width="800">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whoisch4t/whoisch4t/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whoisch4t/whoisch4t/output/pacman-contribution-graph.svg">
+    <img alt="GitHub katkı grafiğimi yiyen Pac-Man" src="https://raw.githubusercontent.com/whoisch4t/whoisch4t/output/pacman-contribution-graph.svg" width="800">
   </picture>
 </div>
 
 <h2 align="center">Teknolojiler</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,express,nestjs,go,fastapi,postgres,prisma,redis,docker,kubernetes,terraform,githubactions&perline=9" alt="TypeScript, JavaScript, React, Next.js, Vue, Tailwind CSS, Node.js, Express, NestJS, Go, FastAPI, PostgreSQL, Prisma, Redis, Docker, Kubernetes, Terraform, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,express,go,cs,lua,postgres,mysql,prisma,redis,docker,nginx,linux,githubactions,figma&perline=10" alt="TypeScript, JavaScript, React, React Native, Next.js, Vue, Tailwind CSS, Node.js, Express, Go, C#, Lua, PostgreSQL, MySQL, Prisma, Redis, Docker, Nginx, Linux, GitHub Actions, Figma" />
 </p>
 
 <h2 align="center">İş</h2>
@@ -40,11 +39,25 @@
     </td>
     <td valign="top">
       <h3><a href="https://bleemapp.com">Bleem</a></h3>
-      <b>Lead Developer · UI/UX Designer</b><br /><br />
-      Kuzey Kıbrıs için bir ulaşım platformu: yolcuları ve sürücüleri buluşturan iki taraflı bir pazar yeri. Canlı sürücü takibi, sürücüler için iş akışı araçları ve VIP transferler için bir arka uç içeriyor. Frontend geliştirmeyi yönetiyor, ürünün arayüzünü ve kullanıcı deneyimini tasarlıyorum.<br /><br />
-      React Native (Expo) ile yolcu ve sürücü uygulamaları, Socket.IO ile gerçek zamanlı sunucu, PostgreSQL ve Redis üzerinde Express API, yönetim ve iş ortağı panelleri.<br /><br />
-      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,nodejs,express,postgres,redis,docker" height="32" alt="TypeScript, React, React Native, Next.js, Vite, Tailwind CSS, Node.js, Express, PostgreSQL, Redis, Docker" /><br /><br />
-      <sub>Gerçek kullanıcıları olan, yayındaki bir ürün. Kodu kapalı olduğu için okuyabileceğin projeler aşağıdaki açık repolar.</sub>
+      <b>Lead Developer · UI/UX Designer</b> · <sub>Mayıs 2026 – devam ediyor · uzaktan</sub><br /><br />
+      Kuzey Kıbrıs'ta Girne'de pilot olarak çalışan bir taksi çağırma platformu. Yolculuk başına komisyon yerine sürücü aboneliği modeliyle kurgulandı. Frontend geliştirmeyi yönetiyor, ürünün arayüzünü ve kullanıcı deneyimini Figma'da tasarlıyorum.<br /><br />
+      React Native (Expo) ile iOS ve Android için yolcu ve sürücü uygulamaları, yönetim ve iş ortağı panelleri, web sitesi. Eşleştirme sistemi en yakın aktif sürücüleri indeksli PostGIS sorgusuyla buluyor, yolculuğu sürücülere 15 saniyelik sürelerle tek tek teklif ediyor, yakında kimse yoksa arama yarıçapını 5 km'den 10 km'ye genişletiyor. PostgreSQL üzerinde Express API ve gerçek zamanlı socket sunucusu; Docker içinde, Nginx arkasında çalışıyor.<br /><br />
+      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,docker,nginx,figma" height="32" alt="TypeScript, React, React Native, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Docker, Nginx, Figma" /><br /><br />
+      <sub>Yayında olan bir ürün, kodu kapalı. Okuyabileceğin projeler aşağıdaki açık repolar.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <img src="icons/fiveline.png" width="90" alt="FiveLine" />
+    </td>
+    <td valign="top">
+      <h3><a href="https://fiveline.com.tr">FiveLine</a></h3>
+      <b>Kurucu Ortak · Geliştirici</b> · <sub>2024 – devam ediyor</sub><br /><br />
+      Bir arkadaşımla yürüttüğüm, oyun topluluklarına yazılım satan küçük bir stüdyo. <b>10'dan fazla ücretli müşteri.</b><br /><br />
+      <b>Hizmet olarak Discord botu:</b> multi-tenant botlar. PayTR üzerinden yapılan ödeme yeni bir bot örneğini otomatik kuruyor; müşteri Discord hesabını bağladıktan sonra her şeyi web panelinden ayarlıyor. Ayrıca başvuru, yetkili ve ban itirazı formları için her topluluğun kendi tasarımıyla çalışan bir form oluşturucu.<br /><br />
+      <b>FiveM sunucu köprüsü:</b> sunucu dump'ları hilecilerin client tarafındaki tüm Lua dosyalarını okumasına izin veriyor, bu yüzden client'ta tutulan token'lar sızıyor. Sunucu tarafı C#, client tarafı Lua olan bir resource yazdım. Bu resource socket sunucumuza, sunucunun kayıtlı IP'siyle doğrulanan bir lisans anahtarıyla bağlanıyor; böylece gizli bilgiler hiç client'a ulaşmıyor. Sunucu sahipleri panelden konsola komut gönderebiliyor, oyuncuları ve araçları canlı 3D haritada izleyebiliyor. Harita yalnızca konum en az 0,5 birim değiştiğinde güncelleniyor.<br /><br />
+      <img src="https://skillicons.dev/icons?i=nodejs,cs,lua,mysql,discord" height="32" alt="Node.js, C#, Lua, MySQL, Discord" /><br /><br />
+      <sub>Kodu kapalı.</sub>
     </td>
   </tr>
 </table>
