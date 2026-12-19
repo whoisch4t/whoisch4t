@@ -62,35 +62,6 @@
   </tr>
 </table>
 
-<h2 align="center">Seçili projeler</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/jobflow">jobflow</a></h3>
-      İş arama takipçisi: sürükle-bırak panoda başvurular, durum geçmişi, mülakatlar, teklifler ve CV sürümleri; ayrıca geri dönüş, mülakat ve teklif oranları üzerine analizler. Dönen refresh token'lar, Türkçe ve İngilizce arayüz.<br /><br />
-      <img src="https://skillicons.dev/icons?i=ts,nextjs,express,prisma,postgres,docker" height="32" alt="TypeScript, Next.js, Express, Prisma, PostgreSQL, Docker" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/convo">convo</a></h3>
-      Gerçek zamanlı ekip sohbeti: çalışma alanları, açık ve özel kanallar, dosya paylaşımı, @bahsetmeler, çevrimiçi durumu, yazıyor göstergesi ve okundu bilgisi. Redis pub/sub üzerinde ham WebSocket'ler, bu sayede birden fazla sunucuda çalışıyor.<br /><br />
-      <img src="https://skillicons.dev/icons?i=ts,nextjs,express,redis,postgres,docker" height="32" alt="TypeScript, Next.js, Express, Redis, PostgreSQL, Docker" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/i18n-auto">i18n-auto</a></h3>
-      i18n JSON dosyalarını senkron tutan ve sadece eksik ya da değişen anahtarları DeepL ile çeviren bir CLI. Yer tutucular bozulmuyor; <code>--check</code> modu da çeviriler güncel değilse CI'ı durduruyor.<br /><br />
-      <img src="https://skillicons.dev/icons?i=js,nodejs" height="32" alt="JavaScript, Node.js" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/daily-onekb-dump">daily-onekb-dump</a></h3>
-      Küçük bir deney: her gün tam 1024 baytlık bir şey bırakmak.<br /><br />
-      <img src="https://skillicons.dev/icons?i=vue" height="32" alt="Vue" />
-    </td>
-  </tr>
-</table>
-
 <h2 align="center">İletişim</h2>
 
 <p align="center">
