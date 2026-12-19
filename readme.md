@@ -62,35 +62,6 @@
   </tr>
 </table>
 
-<h2 align="center">Selected projects</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/jobflow">jobflow</a></h3>
-      Job search tracker: applications on a drag-and-drop board, status history, interviews, offers and CV versions, plus analytics on response, interview and offer rates. Rotating refresh tokens, English and Turkish UI.<br /><br />
-      <img src="https://skillicons.dev/icons?i=ts,nextjs,express,prisma,postgres,docker" height="32" alt="TypeScript, Next.js, Express, Prisma, PostgreSQL, Docker" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/convo">convo</a></h3>
-      Realtime team chat with workspaces, public and private channels, file sharing, @mentions, presence, typing indicators and read receipts. Raw WebSockets with Redis pub/sub, so it scales past one server.<br /><br />
-      <img src="https://skillicons.dev/icons?i=ts,nextjs,express,redis,postgres,docker" height="32" alt="TypeScript, Next.js, Express, Redis, PostgreSQL, Docker" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/i18n-auto">i18n-auto</a></h3>
-      CLI that keeps i18n JSON files in sync and translates only missing or changed keys with DeepL. Placeholders stay intact, and a <code>--check</code> mode fails CI when translations are out of date.<br /><br />
-      <img src="https://skillicons.dev/icons?i=js,nodejs" height="32" alt="JavaScript, Node.js" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/whoisch4t/daily-onekb-dump">daily-onekb-dump</a></h3>
-      A small experiment: leave exactly 1024 bytes of something, every day.<br /><br />
-      <img src="https://skillicons.dev/icons?i=vue" height="32" alt="Vue" />
-    </td>
-  </tr>
-</table>
-
 <h2 align="center">Contact</h2>
 
 <p align="center">
